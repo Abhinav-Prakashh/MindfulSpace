@@ -1,0 +1,147 @@
+/* ============================================
+   MindfulSpace - Analytics CSS
+   css/analytics.css
+   ============================================ */
+
+body{
+  background:linear-gradient(135deg,#4a86f7,#3675ec);
+  padding:18px;
+}
+
+.container{
+  height:95vh;
+  display:grid;
+  grid-template-columns:240px 1fr;
+}
+
+/* Sidebar override for analytics */
+.sidebar{
+  position:relative;
+  z-index:999;
+}
+
+.main{
+  position:relative;
+  z-index:1;
+  padding:24px;
+}
+
+.topbar h1{
+  font-size:30px;
+}
+
+.report-btn{
+  padding:10px 16px;
+  border:none;
+  border-radius:22px;
+  background:#f1f3f7;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+/* Filters */
+
+.filters{
+  display:flex;
+  gap:10px;
+  margin-bottom:20px;
+  flex-wrap:wrap;
+}
+
+.filter{
+  padding:8px 14px;
+  border-radius:20px;
+  background:#f1f3f7;
+  font-size:13px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.filter.active,
+.filter:hover{
+  background:#4a86f7;
+  color:#fff;
+}
+
+/* Stats */
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;
+  margin-bottom:20px;
+}
+
+.stat{
+  background:#fff;
+  padding:18px;
+  border-radius:18px;
+  box-shadow:0 6px 14px rgba(0,0,0,.05);
+}
+
+.stat small{
+  color:#666;
+  font-size:13px;
+}
+
+.stat h2{
+  margin-top:8px;
+  font-size:28px;
+}
+
+.green{
+  color:#18a54a;
+  font-size:12px;
+}
+
+.red{
+  color:#e34d4d;
+  font-size:12px;
+}
+
+/* Chart */
+
+.chart{
+  height:320px;
+  background:linear-gradient(to top,#eef4ff,#fff);
+  border-radius:16px;
+  overflow:hidden;
+}
+
+svg{
+  width:100%;
+  height:100%;
+}
+
+.bottom-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px;
+}
+
+.tag{
+  display:inline-block;
+  padding:8px 12px;
+  border-radius:20px;
+  background:#eef4ff;
+  color:#2f66ff;
+  font-size:13px;
+  margin:6px 6px 0 0;
+}
+
+.list div{
+  padding:10px 0;
+  border-bottom:1px solid #eee;
+  font-size:14px;
+}
+
+@media(max-width:1100px){
+  .container{
+    grid-template-columns:1fr;
+    height:auto;
+  }
+  .stats,
+  .bottom-grid{
+    grid-template-columns:1fr;
+  }
+}

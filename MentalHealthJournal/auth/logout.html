@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Logout - MindfulSpace</title>
+<link rel="stylesheet" href="../css/styles.css">
+<link rel="stylesheet" href="../css/logout.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+
+    <div>
+      <div class="logo">🕊 MindfulSpace</div>
+
+      <div class="menu">
+        <a href="../pages/dashboard.html">🏠 Mood Dashboard</a>
+        <a href="../pages/journal.html">📔 Daily Journal</a>
+        <a href="../pages/calendar.html">📅 Calendar</a>
+        <a href="../pages/analytics.html">📊 Analytics</a>
+        <a href="../pages/insights.html">💡 Insights &amp; Goals</a>
+      </div>
+    </div>
+
+    <div class="bottom">
+      <a href="../pages/settings.html">⚙ Settings</a>
+      <a href="logout.html" class="active">↩ Logout</a>
+      <div class="profile" id="profileName">👤 User</div>
+    </div>
+
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+
+    <div class="topbar">
+      <h1>Logout Confirmation</h1>
+      <p>Safely end your current session</p>
+    </div>
+
+    <div class="center">
+
+      <div class="card">
+
+        <div class="icon">↪</div>
+
+        <h2>Ready to leave?</h2>
+
+        <p>Your journal entries and mood data are encrypted and safely stored.</p>
+
+        <div class="check">
+          <input type="checkbox" id="clearCache" checked>
+          <label for="clearCache">Clear local cache on this device</label>
+          <div class="bottom-note">Removes temporary data for enhanced privacy on shared devices.</div>
+        </div>
+
+        <button class="btn primary" onclick="logoutNow()">✔ Confirm Logout</button>
+
+        <button class="btn secondary" onclick="window.location.href='../pages/dashboard.html'">
+          Cancel / Return to Dashboard
+        </button>
+
+        <div class="footer">
+          <span>🛡 Privacy Policy</span>
+          <span>● Help Center</span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="../js/main.js"></script>
+<script src="../js/logout.js"></script>
+</body>
+</html>

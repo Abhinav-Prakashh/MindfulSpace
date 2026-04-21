@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - MindfulSpace</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/dashboard.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <div>
+          <div class="logo">🕊 MindfulSpace</div>
+
+          <div class="menu">
+            <a href="dashboard.html" class="active">🏠 Mood Dashboard</a>
+            <a href="journal.html">📔 Daily Journal</a>
+            <a href="calendar.html">📅 Calendar</a>
+            <a href="analytics.html">📊 Analytics</a>
+            <a href="insights.html">💡 Insights &amp; Goals</a>
+          </div>
+        </div>
+
+        <div class="bottom">
+          <a href="settings.html">⚙ Settings</a>
+          <a href="../auth/logout.html">↩ Logout</a>
+          <div class="profile" id="profileName">👤 User</div>
+        </div>
+      </div>
+
+      <!-- Main -->
+      <div class="main">
+        <div class="top">
+          <div>
+            <h1 id="greet">Dear User</h1>
+            <p id="timeText">How are you really feeling today?</p>
+          </div>
+          <button
+            class="newBtn"
+            onclick="window.location.href = 'journal.html'"
+          >
+            + New Entry
+          </button>
+        </div>
+
+        <div class="grid">
+          <!-- Left -->
+          <div>
+            <div class="card">
+              <h2 style="text-align: center">Quick Check-in</h2>
+              <div class="moods">
+                <div class="mood" onclick="setMood(this, 'Terrible', '😫')">
+                  <span class="face">😫</span>Terrible
+                </div>
+                <div class="mood" onclick="setMood(this, 'Bad', '😟')">
+                  <span class="face">😟</span>Bad
+                </div>
+                <div class="mood active" onclick="setMood(this, 'Okay', '😐')">
+                  <span class="face">😐</span>Okay
+                </div>
+                <div class="mood" onclick="setMood(this, 'Good', '🙂')">
+                  <span class="face">🙂</span>Good
+                </div>
+                <div class="mood" onclick="setMood(this, 'Great', '🤩')">
+                  <span class="face">🤩</span>Great
+                </div>
+              </div>
+              <p id="selectedCheckIn" style="margin-top: 12px; color: #ff9900">
+                Selected: Okay 😐
+              </p>
+            </div>
+          </div>
+
+          <!-- Right -->
+          <div>
+            <div class="card">
+              <h3>Coping Tools</h3>
+              <div
+                class="tool"
+                onclick="alert('Take slow deep breaths for 2 minutes')"
+              >
+                🫁 Breathing Exercise
+              </div>
+              <div
+                class="tool"
+                onclick="alert('Close eyes and meditate peacefully')"
+              >
+                🧘 Guided Meditation
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lower -->
+        <div class="lower">
+          <div class="card">
+            <h3>Current Streak</h3>
+            <div class="big" id="streak">12</div>
+            <div class="small">days</div>
+            <div class="bar"><div class="fill"></div></div>
+          </div>
+
+          <div class="card">
+            <h3>Weekly Mood Trend</h3>
+            <div class="graph">
+              <svg viewBox="0 0 300 90">
+                <polyline
+                  fill="none"
+                  stroke="#4a86f7"
+                  stroke-width="4"
+                  points="0,60 50,45 100,55 150,70 200,40 250,30 300,45"
+                />
+              </svg>
+            </div>
+          </div>
+
+          <div class="card calendar-card">
+            <h3 id="monthText">October 2023</h3>
+            <table id="cal"></table>
+          </div>
+        </div>
+
+        <!-- Recent -->
+        <div class="card recent">
+          <h3>Recent Entries</h3>
+
+          <div class="entry">
+            <div class="entryEmoji" id="emoji1">🙂</div>
+            <div>
+              <h4>Peaceful morning walk</h4>
+              <p>
+                Felt grounded after taking 30 minutes to walk outside before
+                starting work.
+              </p>
+            </div>
+          </div>
+
+          <div class="entry">
+            <div class="entryEmoji">😟</div>
+            <div>
+              <h4>Overwhelmed with tasks</h4>
+              <p>
+                Too many deadlines piling up at once. Tried breathing exercise.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/dashboard.js"></script>
+  </body>
+</html>

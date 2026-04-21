@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Analytics Hub - MindfulSpace</title>
+<link rel="stylesheet" href="../css/styles.css">
+<link rel="stylesheet" href="../css/analytics.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+
+    <div>
+      <div class="logo">🕊 MindfulSpace</div>
+
+      <div class="menu">
+        <a href="dashboard.html">🏠 Mood Dashboard</a>
+        <a href="journal.html">📘 Daily Journal</a>
+        <a href="calendar.html">📅 Calendar</a>
+        <a href="analytics.html" class="active">📊 Analytics</a>
+        <a href="insights.html">💡 Insights &amp; Goals</a>
+      </div>
+    </div>
+
+    <div class="bottom">
+      <a href="settings.html">⚙ Settings</a>
+      <a href="../auth/logout.html">↩ Logout</a>
+      <div class="profile" id="profileName">👤 User</div>
+    </div>
+
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+
+    <div class="topbar">
+      <div>
+        <h1>Analytics Hub</h1>
+        <p>Deep dive into your mood patterns and correlations</p>
+      </div>
+      <button class="report-btn" onclick="downloadReport()">📥 Download Report</button>
+    </div>
+
+    <!-- Filters -->
+    <div class="filters">
+      <div class="filter active">7 Days</div>
+      <div class="filter">30 Days</div>
+      <div class="filter">3 Months</div>
+      <div class="filter">Custom</div>
+      <div class="filter">🏷 Filter Tags</div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+
+      <div class="stat">
+        <small>Average Mood</small>
+        <h2 id="avgMood">Good</h2>
+        <div class="green">+12%</div>
+      </div>
+
+      <div class="stat">
+        <small>Avg. Sleep Quality</small>
+        <h2>7.2 hrs</h2>
+        <div class="green">+0.5h</div>
+      </div>
+
+      <div class="stat">
+        <small>Stress Levels</small>
+        <h2>Moderate</h2>
+        <div class="red">-5%</div>
+      </div>
+
+    </div>
+
+    <!-- Chart -->
+    <div class="card">
+      <h3>Mood Trends Over Time</h3>
+      <p>Track your emotional fluctuations across the selected period.</p>
+      <div class="chart">
+        <svg viewBox="0 0 700 320">
+          <polyline
+            fill="rgba(74,134,247,.12)"
+            stroke="#4a86f7"
+            stroke-width="4"
+            points="20,220 90,140 160,170 230,260 300,90 370,70 440,90 510,190 580,120 650,110 700,140"/>
+          <polyline
+            fill="none"
+            stroke="#8fa8ff"
+            stroke-width="2"
+            stroke-dasharray="5,5"
+            points="20,230 90,200 160,220 230,280 300,120 370,110 440,170 510,200 580,180 650,170 700,190"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Bottom -->
+    <div class="bottom-grid">
+
+      <div class="card">
+        <h3>Top Correlations</h3>
+        <div class="tag">Exercise = Better Mood</div>
+        <div class="tag">Sleep = Less Stress</div>
+        <div class="tag">Meditation = Calmness</div>
+        <div class="tag">Workload = Anxiety</div>
+      </div>
+
+      <div class="card">
+        <h3>Weekday Averages</h3>
+        <div class="list">
+          <div>Monday - 😐 Okay</div>
+          <div>Tuesday - 🙂 Good</div>
+          <div>Wednesday - 😟 Low</div>
+          <div>Thursday - 🙂 Good</div>
+          <div>Friday - 🤩 Great</div>
+          <div>Weekend - 🤩 Excellent</div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="../js/main.js"></script>
+<script src="../js/analytics.js"></script>
+</body>
+</html>

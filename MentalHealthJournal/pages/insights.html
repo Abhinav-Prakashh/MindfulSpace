@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Insights &amp; Goals - MindfulSpace</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/insights.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <div>
+          <div class="logo">🕊 MindfulSpace</div>
+
+          <div class="menu">
+            <a href="dashboard.html">🏠 Mood Dashboard</a>
+            <a href="journal.html">📔 Daily Journal</a>
+            <a href="calendar.html">📅 Calendar</a>
+            <a href="analytics.html">📊 Analytics</a>
+            <a href="insights.html" class="active">💡 Insights &amp; Goals</a>
+          </div>
+        </div>
+
+        <div class="bottom">
+          <a href="settings.html">⚙ Settings</a>
+          <a href="../auth/logout.html">↩ Logout</a>
+          <div class="profile" id="profileName">👤 User</div>
+        </div>
+      </div>
+
+      <!-- Main -->
+      <div class="main">
+        <div class="topbar">
+          <div>
+            <h1>Insights &amp; Goals</h1>
+            <p>Discover patterns and set mindful intentions</p>
+          </div>
+          <button class="goalBtn" onclick="addGoal()">+ New Goal</button>
+        </div>
+
+        <div class="grid">
+          <!-- Left Side — Pattern Recognition (loaded from DB by insights.js) -->
+          <div id="patternSection">
+            <p style="color: #aaa">Loading patterns...</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/insights.js"></script>
+  </body>
+</html>

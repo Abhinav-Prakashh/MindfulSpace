@@ -1,0 +1,280 @@
+/* ============================================
+   MindfulSpace - Auth Pages CSS
+   css/auth.css  (index, login, signup, setup)
+   ============================================ */
+
+/* ── Two-column wrapper ── */
+
+.wrapper{
+  width:1100px;
+  max-width:100%;
+  background:white;
+  border-radius:22px;
+  overflow:hidden;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* same selector used in login/signup */
+.container.auth-container{
+  width:1100px;
+  max-width:100%;
+  background:#fff;
+  border-radius:24px;
+  overflow:hidden;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  box-shadow:0 20px 45px rgba(0,0,0,0.15);
+}
+
+/* ── Left panel ── */
+
+.left{
+  background:linear-gradient(180deg,#4a86f7,#3a73ea);
+  color:white;
+  padding:45px;
+  position:relative;
+  min-height:700px;
+}
+
+.left .logo{
+  font-size:18px;
+  font-weight:bold;
+  margin-bottom:55px;
+  padding:0;
+}
+
+.left h1{
+  font-size:58px;
+  line-height:1;
+  margin-bottom:25px;
+  max-width:420px;
+}
+
+.left p{
+  max-width:430px;
+  font-size:18px;
+  line-height:1.7;
+  color:#e7efff;
+}
+
+/* illustration / hero */
+
+.illustration,
+.hero{
+  position:absolute;
+  bottom:30px;
+  left:50%;
+  transform:translateX(-50%);
+}
+
+.illustration img,
+.hero img{
+  width:270px;
+  height:auto;
+  animation:float 4s ease-in-out infinite;
+  filter:drop-shadow(0 15px 25px rgba(0,0,0,0.18));
+}
+
+/* ── Right panel ── */
+
+.right{
+  background:#fafafa;
+  padding:60px 45px;
+}
+
+.right h2{
+  font-size:42px;
+  margin-bottom:10px;
+  color:#111;
+}
+
+.sub{
+  color:#666;
+  margin-bottom:28px;
+}
+
+/* info card on landing */
+.right .card{
+  background:#eef4ff;
+  padding:18px;
+  border-radius:14px;
+  border:1px solid #dce7ff;
+  margin-bottom:18px;
+  line-height:1.6;
+  box-shadow:none;
+}
+
+.row{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:14px;
+  margin-bottom:18px;
+}
+
+.small{
+  background:white;
+  padding:16px;
+  border-radius:14px;
+  border:1px solid #e2e2e2;
+  line-height:1.6;
+}
+
+.selected{
+  border:2px solid #4a86f7;
+}
+
+.option{
+  display:flex;
+  gap:10px;
+  margin:14px 0;
+  font-size:14px;
+  color:#333;
+}
+
+/* ── Buttons ── */
+
+button{
+  width:100%;
+  padding:16px;
+  border:none;
+  border-radius:40px;
+  font-weight:bold;
+  cursor:pointer;
+  font-size:15px;
+  margin-top:12px;
+}
+
+.primary{
+  background:#081224;
+  color:white;
+}
+
+.secondary{
+  background:white;
+  border:1px solid #ddd;
+}
+
+/* ── Footer note ── */
+
+.footer{
+  text-align:center;
+  font-size:12px;
+  color:#777;
+  margin-top:18px;
+}
+
+.footer a{
+  color:#3a73ea;
+  text-decoration:none;
+}
+
+/* ── Form inputs (login / signup) ── */
+
+label{
+  display:block;
+  font-size:14px;
+  margin-top:16px;
+  margin-bottom:8px;
+  font-weight:600;
+  color:#222;
+}
+
+input[type=email],
+input[type=password],
+input[type=text],
+input[type=number]{
+  width:100%;
+  padding:15px 18px;
+  border-radius:12px;
+  border:1px solid #ddd;
+  font-size:14px;
+  outline:none;
+}
+
+input:focus{
+  border:1px solid #4a86f7;
+}
+
+.form-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:14px;
+  font-size:13px;
+  color:#666;
+}
+
+.form-row a{
+  text-decoration:none;
+  color:#3976eb;
+}
+
+.bottom-link{
+  text-align:center;
+  margin-top:22px;
+  font-size:14px;
+  color:#666;
+}
+
+.bottom-link a{
+  color:#3976eb;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+.note{
+  font-size:12px;
+  color:#777;
+  margin-top:6px;
+}
+
+.check{
+  display:flex;
+  gap:10px;
+  align-items:flex-start;
+  font-size:13px;
+  margin-top:20px;
+  color:#555;
+}
+
+/* back circle button */
+.back-btn{
+  width:34px;
+  height:34px;
+  border-radius:50%;
+  background:#f0f0f0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  cursor:pointer;
+  margin-bottom:15px;
+}
+
+/* ── Mobile ── */
+
+@media(max-width:900px){
+
+  .wrapper,
+  .container.auth-container{
+    grid-template-columns:1fr;
+  }
+
+  .left{
+    min-height:520px;
+  }
+
+  .left h1{
+    font-size:42px;
+  }
+
+  .right h2{
+    font-size:34px;
+  }
+
+  .illustration img,
+  .hero img{
+    width:220px;
+  }
+}

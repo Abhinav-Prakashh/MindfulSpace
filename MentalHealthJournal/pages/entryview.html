@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Journal Entry View - MindfulSpace</title>
+<link rel="stylesheet" href="../css/styles.css">
+<link rel="stylesheet" href="../css/entryview.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+
+    <div>
+      <div class="logo">🕊 MindfulSpace</div>
+
+      <div class="menu">
+        <a href="dashboard.html">🏠 Mood Dashboard</a>
+        <a href="journal.html">📔 Daily Journal</a>
+        <a href="calendar.html" class="active">📅 Calendar</a>
+        <a href="analytics.html">📊 Analytics</a>
+        <a href="insights.html">💡 Insights &amp; Goals</a>
+      </div>
+    </div>
+
+    <div>
+      <div class="bottom">
+        <a href="settings.html">⚙ Settings</a>
+        <a href="../auth/logout.html">↩ Logout</a>
+      </div>
+      <div class="profile" id="userName">👤 User</div>
+    </div>
+
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+
+    <div class="topbar">
+
+      <div class="left-head">
+        <div class="back" onclick="window.location.href='calendar.html'">←</div>
+        <div>
+          <h1 id="entryDate">Journal Entry</h1>
+          <div class="status" id="entryMood">Okay</div>
+          <div class="small" id="logTime">Logged recently</div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button onclick="shareEntry()">🔗 Share</button>
+        <button onclick="editEntry()">✏ Edit</button>
+        <button onclick="deleteEntry()">🗑</button>
+      </div>
+
+    </div>
+
+    <div class="grid">
+
+      <!-- Left -->
+      <div>
+
+        <div class="card">
+          <div class="row">
+            <div class="emoji" id="mainEmoji">😐</div>
+            <div>
+              <h3 id="titleText">Balanced emotional state</h3>
+              <p id="summaryText">A stable day with manageable emotions.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>📘 Journal Entry</h3>
+          <p id="journalNote">No saved journal note found.</p>
+
+          <hr style="margin:18px 0;border:none;border-top:1px solid #eee;">
+
+          <h4 style="margin-bottom:10px;">Identified Triggers</h4>
+          <div class="tag-wrap" id="triggerChips">
+            <em style="color:#aaa">Loading...</em>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Right -->
+      <div>
+        <div class="card" id="entryMoodCard">
+          <h3>Mood Summary</h3>
+          <div id="moodSummaryContent" style="margin-top:10px;color:#666;font-size:14px;">
+            Loading...
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="../js/main.js"></script>
+<script src="../js/entryview.js"></script>
+</body>
+</html>

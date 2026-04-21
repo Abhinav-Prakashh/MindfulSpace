@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create Account - MindfulSpace</title>
+<link rel="stylesheet" href="../css/styles.css">
+<link rel="stylesheet" href="../css/auth.css">
+</head>
+<body class="auth-page">
+
+<div class="container auth-container">
+
+  <!-- LEFT -->
+  <div class="left">
+    <div class="logo">🕊 MindfulSpace</div>
+    <h1>Start your journey today</h1>
+    <p>Join thousands of others who are taking control of their mental well-being through daily reflection.</p>
+    <div class="hero">
+      <img src="../assets/images/signup.png" alt="Meditation Girl">
+    </div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="right">
+    <div class="back-btn" onclick="window.location.href='../index.html'">←</div>
+    <h2>Create Account</h2>
+    <p class="sub">Fill in your details to get started.</p>
+
+    <label>Display Name</label>
+    <input type="text" id="username" placeholder="How should we call you?">
+
+    <label>Email Address</label>
+    <input type="email" id="email" placeholder="you@example.com">
+
+    <label>Age</label>
+    <input type="number" id="age" placeholder="Your age" min="1" max="120">
+
+    <label>Password</label>
+    <input type="password" id="password" placeholder="Create a strong password">
+    <div class="note">• 8+ characters &nbsp;&nbsp; • 1 uppercase &nbsp;&nbsp; • 1 number</div>
+
+    <label>Confirm Password</label>
+    <input type="password" id="confirmPassword" placeholder="Repeat your password">
+
+    <button type="button" class="primary" onclick="signupUser()">Continue to Dashboard →</button>
+
+    <div class="bottom-link">
+      Already have an account? <a href="login.html">Log in</a>
+    </div>
+  </div>
+
+</div>
+
+<script src="../js/signup.js"></script>
+</body>
+</html>

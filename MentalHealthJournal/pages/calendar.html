@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calendar - MindfulSpace</title>
+<link rel="stylesheet" href="../css/styles.css">
+<link rel="stylesheet" href="../css/calendar.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+
+    <div>
+      <div class="logo">🕊 MindfulSpace</div>
+
+      <div class="menu">
+        <a href="dashboard.html">🏠 Mood Dashboard</a>
+        <a href="journal.html">📔 Daily Journal</a>
+        <a href="calendar.html" class="active">📅 Calendar</a>
+        <a href="analytics.html">📊 Analytics</a>
+        <a href="insights.html">💡 Insights &amp; Goals</a>
+      </div>
+    </div>
+
+    <div class="bottom">
+      <a href="settings.html">⚙ Settings</a>
+      <a href="../auth/logout.html">↩ Logout</a>
+      <div class="profile" id="profileName">👤 User</div>
+    </div>
+
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+
+    <div class="left">
+
+      <div class="topbar">
+        <div>
+          <h1>Mood Calendar</h1>
+          <p>Track your emotional journey over time</p>
+        </div>
+        <div class="actions">
+          <button class="monthBtn" id="monthText">Month</button>
+          <button class="newBtn" onclick="window.location.href='journal.html'">+ New Entry</button>
+        </div>
+      </div>
+
+      <div class="filters">
+        <div class="tags">
+          <span>Filter by mood:</span>
+          <span class="badge green">Excellent</span>
+          <span class="badge blue">Good</span>
+          <span class="badge yellow">Okay</span>
+        </div>
+        <div>Tags: Work</div>
+      </div>
+
+      <div class="calendarWrap">
+        <div class="grid" id="calendarGrid"></div>
+      </div>
+
+    </div>
+
+    <!-- Right -->
+    <div class="right">
+
+      <div class="sideCard">
+        <h3>Month Overview</h3>
+        <p id="entryCount">Entries this month: 0</p>
+        <p>Keep journaling daily 🌱</p>
+      </div>
+
+      <div class="sideCard">
+        <h3>Mood Legend</h3>
+        <div class="list">
+          <div>🤩 Excellent</div>
+          <div>🙂 Good</div>
+          <div>😐 Okay</div>
+          <div>😟 Bad</div>
+          <div>😫 Awful</div>
+        </div>
+      </div>
+
+      <div class="sideCard">
+        <h3>Common Activities</h3>
+        <div class="list">
+          <div>💼 Work</div>
+          <div>🏃 Exercise</div>
+          <div>📚 Reading</div>
+          <div>🧘 Meditation</div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="../js/main.js"></script>
+<script src="../js/calendar.js"></script>
+</body>
+</html>

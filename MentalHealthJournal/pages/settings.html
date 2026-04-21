@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Settings - MindfulSpace</title>
+<link rel="stylesheet" href="../css/styles.css">
+<link rel="stylesheet" href="../css/settings.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+
+    <div>
+      <div class="logo">🕊 MindfulSpace</div>
+
+      <div class="menu">
+        <a href="dashboard.html">🏠 Mood Dashboard</a>
+        <a href="journal.html">📔 Daily Journal</a>
+        <a href="calendar.html">📅 Calendar</a>
+        <a href="analytics.html">📊 Analytics</a>
+        <a href="insights.html">💡 Insights &amp; Goals</a>
+      </div>
+    </div>
+
+    <div class="bottom">
+      <a href="settings.html" class="active">⚙ Settings</a>
+      <a href="../auth/logout.html">↩ Logout</a>
+      <div class="profile" id="profileName">👤 User</div>
+    </div>
+
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+
+    <div class="topbar">
+      <div>
+        <h1>Settings</h1>
+        <p>Manage your account and app preferences</p>
+      </div>
+      <div class="actions">
+        <button class="btn cancel" onclick="loadData()">Cancel</button>
+        <button class="btn save" onclick="saveSettings()">Save Changes</button>
+      </div>
+    </div>
+
+
+
+    <!-- Profile -->
+    <div class="card">
+      <h3>Profile Information</h3>
+
+      <div class="profile-grid">
+
+        <div class="avatar">
+          <div class="avatar-circle" id="avatarLetter">U</div>
+          <div class="change">Auto Generated</div>
+        </div>
+
+        <div>
+          <div class="form-grid">
+            <div class="input">
+              <label>First Name</label>
+              <input type="text" id="fname">
+            </div>
+            <div class="input">
+              <label>Last Name</label>
+              <input type="text" id="lname">
+            </div>
+          </div>
+
+          <div class="input">
+            <label>Email Address</label>
+            <input type="email" id="email">
+          </div>
+
+          <div class="input">
+            <label>Bio</label>
+            <textarea id="bio"></textarea>
+          </div>
+
+          <div class="input">
+            <label>Theme Preference</label>
+            <select id="theme">
+              <option>Light</option>
+              <option>Dark</option>
+              <option>System</option>
+            </select>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Security -->
+    <div class="card">
+      <h3>Security &amp; Privacy</h3>
+
+      <div class="row">
+        <div>
+          <div><b>🔒 Change Password</b></div>
+          <div class="small">Your password is securely hashed in the database</div>
+        </div>
+        <button class="update" onclick="changePassword()">Update</button>
+      </div>
+
+    </div>
+
+    <!-- Real Stats -->
+    <div class="card">
+      <h3>Your Real Usage Summary</h3>
+
+      <div class="stats">
+        <div class="stat">
+          <h4 id="entryCount">0</h4>
+          <p>Total Journal Entries</p>
+        </div>
+        <div class="stat">
+          <h4 id="streakCount">0</h4>
+          <p>Current Streak</p>
+        </div>
+        <div class="stat">
+          <h4 id="avgMood">-</h4>
+          <p>Average Mood</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="../js/main.js"></script>
+<script src="../js/settings.js"></script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Journal - MindfulSpace</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/journal.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <div>
+          <div class="logo">🕊 MindfulSpace</div>
+
+          <div class="menu">
+            <a href="dashboard.html">🏠 Mood Dashboard</a>
+            <a href="journal.html" class="active">📘 Daily Journal</a>
+            <a href="calendar.html">📅 Calendar</a>
+            <a href="analytics.html">📊 Analytics</a>
+            <a href="insights.html">💡 Insights &amp; Goals</a>
+          </div>
+        </div>
+
+        <div class="bottom">
+          <a href="settings.html">⚙ Settings</a>
+          <a href="../auth/logout.html">↩ Logout</a>
+          <div class="profile" id="profileName">👤 User</div>
+        </div>
+      </div>
+
+      <!-- Past Entries -->
+      <div class="entries">
+        <h3>Past Entries</h3>
+
+        <div class="entry-card">
+          <strong>🙂 Yesterday</strong>
+          <p>Had a productive day at work.</p>
+        </div>
+
+        <div class="entry-card">
+          <strong>😟 Last Week</strong>
+          <p>Woke up feeling anxious about deadlines.</p>
+        </div>
+      </div>
+
+      <!-- Main -->
+      <div class="main">
+        <div class="topbar">
+          <div>
+            <small id="todayDate"></small>
+            <h1>Today's Journal</h1>
+          </div>
+          <div class="top-buttons">
+            <button class="draft" onclick="history.back()">← Back</button>
+            <button class="complete" onclick="saveJournal()">
+              Complete Entry
+            </button>
+          </div>
+        </div>
+
+        <!-- Mood -->
+        <div class="card">
+          <div class="row">
+            <div>
+              <h3>How are you feeling right now?</h3>
+              <div class="moods">
+                <div class="mood" onclick="pickMood(this, 'Terrible', '😫')">
+                  😫
+                </div>
+                <div class="mood" onclick="pickMood(this, 'Bad', '😟')">😟</div>
+                <div class="mood active" onclick="pickMood(this, 'Okay', '😐')">
+                  😐
+                </div>
+                <div class="mood" onclick="pickMood(this, 'Good', '🙂')">
+                  🙂
+                </div>
+                <div class="mood" onclick="pickMood(this, 'Great', '🤩')">
+                  🤩
+                </div>
+              </div>
+              <p id="selectedMood" style="margin-top: 12px; color: #ff9900">
+                Selected: Okay
+              </p>
+            </div>
+
+            <div>
+              <h3>Intensity</h3>
+              <input
+                id="intensityRange"
+                type="range"
+                min="1"
+                max="10"
+                value="6"
+                oninput="updateIntensity(this.value)"
+              />
+              <p
+                id="intensityText"
+                style="font-size: 13px; color: #666; margin-top: 10px"
+              >
+                Moderate
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Activities / Triggers -->
+        <div class="card">
+          <div class="row">
+            <div>
+              <h3>Activities</h3>
+              <div class="chips" id="activityBox">
+                <div class="chip" onclick="toggleChip(this)">Work</div>
+                <div class="chip" onclick="toggleChip(this)">Exercise</div>
+                <div class="chip" onclick="toggleChip(this)">Reading</div>
+                <div class="chip" onclick="toggleChip(this)">Socializing</div>
+                <div class="chip" onclick="toggleChip(this)">Nature Walk</div>
+              </div>
+            </div>
+
+            <div>
+              <h3>Triggers</h3>
+              <div class="chips" id="triggerBox">
+                <div class="chip" onclick="toggleChip(this)">Deadlines</div>
+                <div class="chip" onclick="toggleChip(this)">Traffic</div>
+                <div class="chip" onclick="toggleChip(this)">Poor Sleep</div>
+                <div class="chip" onclick="toggleChip(this)">Conflict</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Journal Text -->
+        <div class="card">
+          <div class="toolbar">
+            <button
+              type="button"
+              class="format-btn"
+              data-command="bold"
+              onclick="formatNote('bold')"
+            >
+              <strong>B</strong>
+            </button>
+            <button
+              type="button"
+              class="format-btn"
+              data-command="italic"
+              onclick="formatNote('italic')"
+            >
+              <em>I</em>
+            </button>
+            <button
+              type="button"
+              class="format-btn"
+              data-command="underline"
+              onclick="formatNote('underline')"
+            >
+              <u>U</u>
+            </button>
+          </div>
+          <div
+            id="journalText"
+            contenteditable="true"
+            spellcheck="true"
+            data-placeholder="Write your thoughts here..."
+          ></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/journal.js"></script>
+  </body>
+</html>
